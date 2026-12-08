@@ -1,0 +1,50 @@
+<FabaoFormulas><List>
+	<Fabao Name="Item_MiBao_Nihilism1_YinYuqi">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_Nihilism1_YinYuqi</ItemName>
+		<Level>0</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+
+	<Fabao Name="Item_MiBao_Nihilism1_YangYuqi">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_Nihilism1_YangYuqi</ItemName>
+		<Level>0</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+
+	<Fabao Name="Item_MiBao_Nihilism1_YinShufa">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_Nihilism1_YinShufa</ItemName>
+		<Level>0</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+
+	<Fabao Name="Item_MiBao_Nihilism1_YangShufa">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_Nihilism1_YangShufa</ItemName>
+		<Level>0</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+
+	<Fabao Name="Item_MiBao_Nihilism1_YinYangShufa">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_Nihilism1_YinYangShufa</ItemName>
+		<Level>0</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+
+	<Fabao Name="Item_MiBao_Nihilism1_YinYangYuqi">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_Nihilism1_YinYangYuqi</ItemName>
+		<Level>0</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+
+</List></FabaoFormulas>

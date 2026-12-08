@@ -1,0 +1,130 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_Nihilism_None1"><!--功法ID-->
+		<DisplayName>万灵魔傀录</DisplayName><!--功法显示名字-->
+		<Desc>昔日傀儡宗的镇派之法，掌阴阳之妙道，得天地之妒怒，如此精妙的阴阳之法却融入了傀儡之法门，属实让人感到有些不伦不类……</Desc>
+		<YinYang>1</YinYang>
+		<SelectDesc>此功法神乎其技，以操纵傀儡而得名，凭傀儡可集百家之长，是否进行修炼？</SelectDesc>
+		<FiveBaseNeed>6,6,6,6,6</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>None</ElementKind>
+		<Hide>3</Hide>
+		<Skill> <!--飞升后可用技能--><!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>jiangdao</li>
+			<li>guanding</li>
+			<li>ciqi</li>
+			<li>kaiguang</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		<Stages>
+			<Stage Name="Stage1" Level="3"><!--炼气期为Level=“1-3"-->
+				<DisplayName>操傀</DisplayName>
+				<Desc>操纵机关傀儡，以得其中玄妙。</Desc>
+				<Value>100000</Value>
+				<Necks>
+					<Neck Location="0.8" Kind="Chance">
+						<DisplayName>得巧</DisplayName>
+						<Desc>[color=#D06508]观凡人之戏偶，悟操傀之精妙。[/color]</Desc>
+						<CostTime>120</CostTime>
+						<SuccessChange>Perception_1_5_25</SuccessChange>
+						<FailedChangeAdd>Perception_1_5_25</FailedChangeAdd>
+						<AddModifier>Gong_Nihilism_None1_Qi1</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>融傀</DisplayName>
+						<Desc>[color=#D06508]融傀儡之身，觉傀儡之感。\n此瓶颈神识越低，越难突破。[/color]</Desc>
+						<CostTime>120</CostTime>
+						<SuccessChange>Perception_1_5_25</SuccessChange>
+						<FailedChangeAdd>Perception_1_5_25</FailedChangeAdd>
+						<ItemCost>
+							<Item name="Item_Other_PuppetTest"/>
+						</ItemCost>
+						<AddModifier>Gong_Nihilism_None1_Qi2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="6"><!--结丹期为Level=“3-6"-->
+				<DisplayName>掌灵</DisplayName>
+				<Desc>融入生灵之魂，化灵傀为己用。</Desc>
+				<Value>300000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>融魂</DisplayName>
+						<Desc>[color=#D06508]融生灵之魂，悟灵之奥妙。\n此瓶颈神识越低，越难突破。[/color]</Desc>
+						<CostTime>120</CostTime>
+						<SuccessChange>Perception_1_5_25</SuccessChange>
+						<FailedChangeAdd>Perception_1_5_25</FailedChangeAdd>
+						<ItemCost>
+							<Item name="Item_SoulCrystalYou"/>
+							<Item name="Item_SoulCrystalNing"/>
+							<Item name="Item_SoulCrystalLing"/>
+							<Item name="Item_SoulCrystalYuanLing"/>
+						</ItemCost>
+						<AddModifier>Gong_Nihilism_None1_Dan1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage3" Level="9"><!--金丹期为Level=“7-9"-->
+				<DisplayName>得天</DisplayName>
+				<Desc>感悟天地之造化，得其纵灵之法。</Desc>
+				<Value>30000000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>天怒</DisplayName>
+						<Desc>[color=#D06508]天道所感，降劫于身。[/color]</Desc>
+						<ThunderValue>5000000</ThunderValue>
+						<NeckCountdown>300</NeckCountdown>
+						<AddModifier>Gong_Nihilism_None1_Dan2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage4" Level="12"><!--元神期为Level=“10-12"-->
+				<DisplayName>化道</DisplayName>
+				<Desc>悟傀儡之觉奥，化成仙之大道。</Desc>
+				<Value>300000000</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Thunder">
+						<DisplayName>天怒</DisplayName>
+						<Desc>[color=#D06508]天道所感，降劫于身。[/color]</Desc>
+						<ThunderValue>20000000</ThunderValue>
+						<NeckCountdown>240</NeckCountdown>
+						<AddModifier>Gong_Nihilism_None1_God1</AddModifier>
+					</Neck>
+					<Neck Location="0.4" Kind="Thunder">
+						<DisplayName>天怒</DisplayName>
+						<Desc>[color=#D06508]天道所感，降劫于身。[/color]</Desc>
+						<ThunderValue>40000000</ThunderValue>
+						<NeckCountdown>180</NeckCountdown>
+						<AddModifier>Gong_Nihilism_None1_God2</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Thunder">
+						<DisplayName>天怒</DisplayName>
+						<Desc>[color=#D06508]天道所感，降劫于身。[/color]</Desc>
+						<ThunderValue>600000000</ThunderValue>
+						<NeckCountdown>120</NeckCountdown>
+						<AddModifier>Gong_Nihilism_None1_God3</AddModifier>
+					</Neck>
+					<Neck Location="0.8" Kind="Thunder">
+						<DisplayName>天怒</DisplayName>
+						<Desc>[color=#D06508]天道所感，降劫于身。[/color]</Desc>
+						<ThunderValue>800000000</ThunderValue>
+						<NeckCountdown>60</NeckCountdown>
+						<AddModifier>Gong_Nihilism_None1_God4</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="God">
+						<DisplayName>成道</DisplayName>
+						<Desc>[color=#D06508]以天劫之力，补身体之缺，成仙道之妙。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>8000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_None1_God5</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+		</Stages>
+	</Gong>
+</List></Gongs>

@@ -1,0 +1,1164 @@
+﻿<SkillTree><List>	
+
+	<Node Name="Gong_NihilismNone1_Yang_a0" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_MakePuppet</Esoterica>
+		<DisplayName>御灵术</DisplayName>
+		<Level>Qi</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_a4" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_a4</Esoterica>
+		<DisplayName>翠葱诀</DisplayName>
+		<Level>Qi</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_a5" Gong="Gong_Nihilism_None1"> 
+		<Level>Qi</Level>
+		<Index>5</Index>
+		<Line>0,1,0,2,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_a6" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_a6</Esoterica>
+		<DisplayName>炼阳</DisplayName>
+		<Level>Qi</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yang_a6_1</li>
+		</Layers>
+		<PreUnit>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_a6_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_YinYang_a6</Esoterica>
+		<DisplayName>太极·炼气</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_a6</li>
+			<li>Gong_NihilismNone1_Yin_a6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_a7" Gong="Gong_Nihilism_None1"> 
+		<Level>Qi</Level>
+		<Index>7</Index>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_a8" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_a8</Esoterica>
+		<DisplayName>人火录</DisplayName>
+		<Level>Qi</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_a10" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_a10</Esoterica>
+		<DisplayName>焚诀</DisplayName>
+		<Level>Qi</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_b0" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_BuidPuppet</Esoterica>
+		<DisplayName>赋灵术</DisplayName>
+		<Level>Dan1</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_a0</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_b4" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_b4</Esoterica>
+		<DisplayName>青竹诀</DisplayName>
+		<Level>Dan1</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_a4</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_b5" Gong="Gong_Nihilism_None1"> 
+		<Level>Dan1</Level>
+		<Index>5</Index>
+		<Line>0,1,0,2,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_b6" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_b6</Esoterica>
+		<DisplayName>少阳</DisplayName>
+		<Level>Dan1</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yang_b6_1</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_a6</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_b6_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_YinYang_b6</Esoterica>
+		<DisplayName>太极·结丹</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_b6</li>
+			<li>Gong_NihilismNone1_Yin_b6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_b7" Gong="Gong_Nihilism_None1"> 
+		<Level>Dan1</Level>
+		<Index>7</Index>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_b8" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_b8</Esoterica>
+		<DisplayName>地火录</DisplayName>
+		<Level>Dan1</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_a8</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_c0" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_Nihilism_None1_Magic_ZKF</Esoterica>
+		<DisplayName>制傀法</DisplayName>
+		<Level>Dan2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_b0</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_c4" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_c4</Esoterica>
+		<DisplayName>碧柳诀</DisplayName>
+		<Level>Dan2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_b4</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_c5" Gong="Gong_Nihilism_None1"> 
+		<Level>Dan2</Level>
+		<Index>5</Index>
+		<Line>0,1,0,2,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_c6" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_c6</Esoterica>
+		<DisplayName>老阳</DisplayName>
+		<Level>Dan2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yang_c6_1</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_b6</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_c6_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_YinYang_c6</Esoterica>
+		<DisplayName>太极·金丹</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_c6</li>
+			<li>Gong_NihilismNone1_Yin_c6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_c7" Gong="Gong_Nihilism_None1"> 
+		<Level>Dan2</Level>
+		<Index>7</Index>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_c8" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_c8</Esoterica>
+		<DisplayName>天火录</DisplayName>
+		<Level>Dan2</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_b8</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_d0" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_Nihilism_None1_Magic_QKDF</Esoterica>
+		<DisplayName>千傀大法</DisplayName>
+		<Level>God</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_c0</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_d4" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_d4</Esoterica>
+		<DisplayName>苍松诀</DisplayName>
+		<Level>God</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_c4</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_d5" Gong="Gong_Nihilism_None1"> 
+		<Level>God</Level>
+		<Index>5</Index>
+		<Line>0,1,0,2,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_d6" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_d6</Esoterica>
+		<DisplayName>纯阳</DisplayName>
+		<Level>God</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yang_d6_1</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_c6</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_d6_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_YinYang_d6</Esoterica>
+		<DisplayName>太极·元神</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_d6</li>
+			<li>Gong_NihilismNone1_Yin_d6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_d7" Gong="Gong_Nihilism_None1"> 
+		<Level>God</Level>
+		<Index>7</Index>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_d8" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_d8</Esoterica>
+		<DisplayName>神火录</DisplayName>
+		<Level>God</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_c8</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_e0" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_Nihilism_None1_Magic_DLJ</Esoterica>
+		<DisplayName>盗灵诀</DisplayName>
+		<Level>God2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yang_e0_1</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_d0</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_e0_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_Nihilism_None1_Magic_ZTB</Esoterica>
+		<DisplayName>化傀诀</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_e0</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_e4" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_e4</Esoterica>
+		<DisplayName>染墨诀</DisplayName>
+		<Level>God2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yang_e4_1</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_d4</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_e4_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Item_MiBao_Nihilism1_YangYuqi</Esoterica>
+		<DisplayName>至阳斩阴</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_e4</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_e5" Gong="Gong_Nihilism_None1"> 
+		<Level>God2</Level>
+		<Index>5</Index>
+		<Line>0,1,0,2,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_e6" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_e6</Esoterica>
+		<DisplayName>至阳</DisplayName>
+		<Level>God2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yang_e6_1</li>
+			<li>Gong_NihilismNone1_Yang_e6_2</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_d6</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_e6_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_YinYang_e6</Esoterica>
+		<DisplayName>太极·真仙</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_e6</li>
+			<li>Gong_NihilismNone1_Yin_e6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_e6_2" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Item_MiBao_Nihilism1_YinYangYuqi</Esoterica>
+		<DisplayName>太极两仪</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_e6_1</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_e7" Gong="Gong_Nihilism_None1"> 
+		<Level>God2</Level>
+		<Index>7</Index>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_e8" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yang_e8</Esoterica>
+		<DisplayName>焚世录</DisplayName>
+		<Level>God2</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yang_e8_1</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_d8</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yang_e8_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Item_MiBao_Nihilism1_YangShufa</Esoterica>
+		<DisplayName>至阳纯罡</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_e8</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_a0" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_MakePuppet</Esoterica>
+		<DisplayName>御灵术</DisplayName>
+		<Level>Qi</Level>
+		<Index>0</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_a4" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_a4</Esoterica>
+		<DisplayName>利气罡</DisplayName>
+		<Level>Qi</Level>
+		<Index>4</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_a5" Gong="Gong_Nihilism_None1"> 
+		<Level>Qi</Level>
+		<Index>5</Index>
+		<Depth>1</Depth>
+		<Line>0,1,0,2,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_a6" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_a6</Esoterica>
+		<DisplayName>炼阴</DisplayName>
+		<Level>Qi</Level>
+		<Index>6</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yin_a6_1</li>
+		</Layers>
+		<PreUnit>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_a6_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_YinYang_a6</Esoterica>
+		<DisplayName>太极·炼气</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_a6</li>
+			<li>Gong_NihilismNone1_Yin_a6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_a7" Gong="Gong_Nihilism_None1"> 
+		<Level>Qi</Level>
+		<Index>7</Index>
+		<Depth>1</Depth>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_a8" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_a8</Esoterica>
+		<DisplayName>气水法</DisplayName>
+		<Level>Qi</Level>
+		<Index>8</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_a10" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_a10</Esoterica>
+		<DisplayName>天水化伤术</DisplayName>
+		<Level>Qi</Level>
+		<Index>10</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_b0" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_BuidPuppet</Esoterica>
+		<DisplayName>赋灵术</DisplayName>
+		<Level>Dan1</Level>
+		<Index>0</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_a0</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_b4" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_b4</Esoterica>
+		<DisplayName>锐金罡</DisplayName>
+		<Level>Dan1</Level>
+		<Index>4</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_a4</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_b5" Gong="Gong_Nihilism_None1"> 
+		<Level>Dan1</Level>
+		<Index>5</Index>
+		<Depth>1</Depth>
+		<Line>0,1,0,2,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_b6" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_b6</Esoterica>
+		<DisplayName>少阴</DisplayName>
+		<Level>Dan1</Level>
+		<Index>6</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yin_b6_1</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_a6</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_b6_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_YinYang_b6</Esoterica>
+		<DisplayName>太极·结丹</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_b6</li>
+			<li>Gong_NihilismNone1_Yin_b6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_b7" Gong="Gong_Nihilism_None1"> 
+		<Level>Dan1</Level>
+		<Index>7</Index>
+		<Depth>1</Depth>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_b8" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_b8</Esoterica>
+		<DisplayName>凝液法</DisplayName>
+		<Level>Dan1</Level>
+		<Index>8</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_a8</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_c0" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_Nihilism_None1_Magic_ZKF</Esoterica>
+		<DisplayName>制傀法</DisplayName>
+		<Level>Dan2</Level>
+		<Index>0</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_b0</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_c4" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_c4</Esoterica>
+		<DisplayName>裂地罡</DisplayName>
+		<Level>Dan2</Level>
+		<Index>4</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_b4</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_c5" Gong="Gong_Nihilism_None1"> 
+		<Level>Dan2</Level>
+		<Index>5</Index>
+		<Depth>1</Depth>
+		<Line>0,1,0,2,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_c6" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_c6</Esoterica>
+		<DisplayName>老阴</DisplayName>
+		<Level>Dan2</Level>
+		<Index>6</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yin_c6_1</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_b6</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_c6_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_YinYang_c6</Esoterica>
+		<DisplayName>太极·金丹</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_c6</li>
+			<li>Gong_NihilismNone1_Yin_c6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_c7" Gong="Gong_Nihilism_None1"> 
+		<Level>Dan2</Level>
+		<Index>7</Index>
+		<Depth>1</Depth>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_c8" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_c8</Esoterica>
+		<DisplayName>化玄法</DisplayName>
+		<Level>Dan2</Level>
+		<Index>8</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_b8</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_d0" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_Nihilism_None1_Magic_QKDF</Esoterica>
+		<DisplayName>千傀大法</DisplayName>
+		<Level>God</Level>
+		<Index>0</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_c0</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_d4" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_d4</Esoterica>
+		<DisplayName>破天罡</DisplayName>
+		<Level>God</Level>
+		<Index>4</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_c4</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_d5" Gong="Gong_Nihilism_None1"> 
+		<Level>God</Level>
+		<Index>5</Index>
+		<Depth>1</Depth>
+		<Line>0,1,0,2,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_d6" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_d6</Esoterica>
+		<DisplayName>纯阴</DisplayName>
+		<Level>God</Level>
+		<Index>6</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yin_d6_1</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_c6</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_d6_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_YinYang_d6</Esoterica>
+		<DisplayName>太极·元神</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_d6</li>
+			<li>Gong_NihilismNone1_Yin_d6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_d7" Gong="Gong_Nihilism_None1"> 
+		<Level>God</Level>
+		<Index>7</Index>
+		<Depth>1</Depth>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_d8" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_d8</Esoterica>
+		<DisplayName>融阴法</DisplayName>
+		<Level>God</Level>
+		<Index>8</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_c8</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_e0" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_Nihilism_None1_Magic_DLJ</Esoterica>
+		<DisplayName>盗灵诀</DisplayName>
+		<Level>God2</Level>
+		<Index>0</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yin_e0_1</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_d0</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_e0_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_Nihilism_None1_Magic_ZTB</Esoterica>
+		<DisplayName>化傀诀</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_e0</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_e4" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_e4</Esoterica>
+		<DisplayName>弑灭罡</DisplayName>
+		<Level>God2</Level>
+		<Index>4</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yin_e4_1</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_d4</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_e4_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Item_MiBao_Nihilism1_YinYuqi</Esoterica>
+		<DisplayName>至阴斩阳</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_e4</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_e5" Gong="Gong_Nihilism_None1"> 
+		<Level>God2</Level>
+		<Index>5</Index>
+		<Depth>1</Depth>
+		<Line>0,1,0,2,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_e6" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_e6</Esoterica>
+		<DisplayName>至阴</DisplayName>
+		<Level>God2</Level>
+		<Index>6</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yin_e6_1</li>
+			<li>Gong_NihilismNone1_Yin_e6_2</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_d6</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_e6_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_YinYang_e6</Esoterica>
+		<DisplayName>太极·真仙</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yang_e6</li>
+			<li>Gong_NihilismNone1_Yin_e6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_e6_2" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Item_MiBao_Nihilism1_YinYangShufa</Esoterica>
+		<DisplayName>后土纯罡</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_e6_1</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_e7" Gong="Gong_Nihilism_None1"> 
+		<Level>God2</Level>
+		<Index>7</Index>
+		<Depth>1</Depth>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_e8" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Gong_NihilismNone1_Yin_e8</Esoterica>
+		<DisplayName>九幽法</DisplayName>
+		<Level>God2</Level>
+		<Index>8</Index>
+		<Depth>1</Depth>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>Gong_NihilismNone1_Yin_e8_1</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_d8</li>
+		</PreUnit>
+		<MutexUnit>
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_NihilismNone1_Yin_e8_1" Gong="Gong_Nihilism_None1"> 
+		<Esoterica>Item_MiBao_Nihilism1_YinShufa</Esoterica>
+		<DisplayName>至阴纯罡</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_NihilismNone1_Yin_e8</li>
+		</PreUnit>
+	</Node>
+
+</List></SkillTree> 

@@ -1,0 +1,114 @@
+<PhysicalLables><List>
+	<Lable Name="Item_Nihilism_Gone1">
+		<Effects>
+			<li Kind="AttackPower" Addp="2.5"/>
+			<li Kind="LingRecover" Addp="5"/>
+			<li Kind="MaxLing" Addp="10"/>
+			<li Kind="FlySpeed" Addp="5"/>
+			<li Kind="RotSpeed" Addp="5"/>
+			<li Kind="KnockBackResistance" Addv="5"/>
+			<li Kind="KnockBackAddition" Addv="5"/>
+			<li Kind="TailLenght" Addp="1"/>
+			<li Kind="AttackRate" Addv="-5"/>
+		</Effects>
+	</Lable>	
+
+	<Lable Name="Gong_Nihilism_None1_Puppet">
+		<Effects>
+			<li Kind="AttackPower" Addp="5"/>
+			<li Kind="LingRecover" Addp="5"/>
+			<li Kind="MaxLing" Addp="1"/>
+			<li Kind="FlySpeed" Addp="5"/>
+			<li Kind="RotSpeed" Addp="5"/>
+			<li Kind="KnockBackResistance" Addv="5"/>
+			<li Kind="KnockBackAddition" Addv="5"/>
+			<li Kind="TailLenght" Addp="1"/>
+			<li Kind="AttackRate" Addv="-5"/>
+		</Effects>
+	</Lable>	
+
+	<Lable Name="Item_MiBao_Nihilism1_YangYuqi">
+		<Effects>
+			<li Kind="AttackPower" Addp="15"/>
+			<li Kind="LingRecover" Addp="10"/>
+			<li Kind="MaxLing" Addp="5"/>
+			<li Kind="FlySpeed" Addp="10"/>
+			<li Kind="RotSpeed" Addp="10"/>
+			<li Kind="KnockBackResistance" Addv="10"/>
+			<li Kind="KnockBackAddition" Addv="10"/>
+			<li Kind="TailLenght" Addp="1"/>
+			<li Kind="AttackRate" Addv="-10"/>
+		</Effects>
+	</Lable>	
+
+	<Lable Name="Item_MiBao_Nihilism1_YinYuqi">
+		<Effects>
+			<li Kind="AttackPower" Addp="10"/>
+			<li Kind="LingRecover" Addp="15"/>
+			<li Kind="MaxLing" Addp="5"/>
+			<li Kind="FlySpeed" Addp="10"/>
+			<li Kind="RotSpeed" Addp="10"/>
+			<li Kind="KnockBackResistance" Addv="10"/>
+			<li Kind="KnockBackAddition" Addv="10"/>
+			<li Kind="TailLenght" Addp="1"/>
+			<li Kind="AttackRate" Addv="-10"/>
+		</Effects>
+	</Lable>	
+
+	<Lable Name="Item_MiBao_Nihilism1_YangShufa">
+		<Effects>
+			<li Kind="AttackPower" Addp="10"/>
+			<li Kind="LingRecover" Addp="10"/>
+			<li Kind="MaxLing" Addp="5"/>
+			<li Kind="FlySpeed" Addp="15"/>
+			<li Kind="RotSpeed" Addp="15"/>
+			<li Kind="KnockBackResistance" Addv="15"/>
+			<li Kind="KnockBackAddition" Addv="15"/>
+			<li Kind="TailLenght" Addp="1"/>
+			<li Kind="AttackRate" Addv="-15"/>
+		</Effects>
+	</Lable>	
+
+	<Lable Name="Item_MiBao_Nihilism1_YinShufa">
+		<Effects>
+			<li Kind="AttackPower" Addp="10"/>
+			<li Kind="LingRecover" Addp="10"/>
+			<li Kind="MaxLing" Addp="10"/>
+			<li Kind="FlySpeed" Addp="10"/>
+			<li Kind="RotSpeed" Addp="10"/>
+			<li Kind="KnockBackResistance" Addv="10"/>
+			<li Kind="KnockBackAddition" Addv="10"/>
+			<li Kind="TailLenght" Addp="1"/>
+			<li Kind="AttackRate" Addv="-10"/>
+		</Effects>
+	</Lable>	
+
+	<Lable Name="Item_MiBao_Nihilism1_YinYangYuqi">
+		<Effects>
+			<li Kind="AttackPower" Addp="15"/>
+			<li Kind="LingRecover" Addp="15"/>
+			<li Kind="MaxLing" Addp="5"/>
+			<li Kind="FlySpeed" Addp="10"/>
+			<li Kind="RotSpeed" Addp="10"/>
+			<li Kind="KnockBackResistance" Addv="10"/>
+			<li Kind="KnockBackAddition" Addv="10"/>
+			<li Kind="TailLenght" Addp="1"/>
+			<li Kind="AttackRate" Addv="-10"/>
+		</Effects>
+	</Lable>	
+
+	<Lable Name="Item_MiBao_Nihilism1_YinYangShufa">
+		<Effects>
+			<li Kind="AttackPower" Addp="10"/>
+			<li Kind="LingRecover" Addp="10"/>
+			<li Kind="MaxLing" Addp="10"/>
+			<li Kind="FlySpeed" Addp="15"/>
+			<li Kind="RotSpeed" Addp="15"/>
+			<li Kind="KnockBackResistance" Addv="15"/>
+			<li Kind="KnockBackAddition" Addv="15"/>
+			<li Kind="TailLenght" Addp="1"/>
+			<li Kind="AttackRate" Addv="-15"/>
+		</Effects>
+	</Lable>	
+
+</List></PhysicalLables> 

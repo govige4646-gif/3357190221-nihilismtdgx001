@@ -1,0 +1,39 @@
+﻿<Stories><List>
+	<Story Name="Story_Item_Nihilism_Gone1"  Parent="BaseFillingStory">
+		<DisplayName>查阅</DisplayName>
+		<Desc>[NAME]尝试查看其中的内容……</Desc>
+		<Selections>
+			<li>
+				<Display>参悟功法密卷</Display>
+				<OKResult>
+					<![CDATA[
+					if 
+						me:CheckFeature("100000101") == true or
+						me:CheckFeature("Panda2") == true then 
+						me:AddMsg("[NAME]尝试参悟功法，只见一道金光闪过，[IT]掌握了《万灵魔傀录》的修行之法。");
+						me:UnLockGong("Gong_Nihilism_None1");
+						local npcmgr = me.npcObj.PropertyMgr;
+						local npc = me.npcObj;
+						npc:LeaveFlying();
+						npc.JobEngine:ClearJob();
+						npcmgr:AddAge(-(me:GetAge()-12));
+						npcmgr.Practice:Up2Disciple("Gong_Nihilism_None1");
+						if me:CheckFeature("100000101") == true then
+							npc.LuaHelper:AddTitle("万傀魔君","《万灵魔傀录》的传人，傀儡宗的遗泽。",4);
+						end
+					else
+						me:AddMsg("[NAME]尝试参悟功法，但很可惜，他没有这份天资。");
+					end
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>放弃</Display>
+				<OKResult>
+					me:AddMsg(XT("[NAME]突然不想参悟了，于是放下了密卷。"));
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+</List></Stories>

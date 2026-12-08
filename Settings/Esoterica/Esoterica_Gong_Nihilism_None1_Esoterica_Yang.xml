@@ -1,0 +1,228 @@
+﻿<Esotericas><List>
+	
+	<Esoterica Name="Gong_NihilismNone1_Yang_a4">
+		<DisplayName>翠葱诀</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<GLevel>Qi</GLevel>
+		<Element>Mu</Element>
+		<EffectDesc>[size=10][color=#D06508]提高炼气级别的御器属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_a4</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_a6">
+		<DisplayName>炼阳</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]提高炼气级别的法宝回灵属性降低炼气级别的术法冷却、术法灵气消耗与吟唱时间属性。。[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_a6</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_a8">
+		<DisplayName>人火录</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<GLevel>Qi</GLevel>
+		<Element>Huo</Element>
+		<EffectDesc>[size=10][color=#D06508]提高炼气级别的术法属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_a8</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_a10">
+		<DisplayName>焚诀</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>12</Difficulty>
+		<GLevel>Qi</GLevel>
+		<Element>Huo</Element>
+		<EffectDesc>[size=10][color=#D06508]引动火之灵气，焚尽一切！[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Gong_NihilismNone1_Yang_a10</li>
+		</Skills>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_b4">
+		<DisplayName>青竹诀</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>9</Difficulty>
+		<GLevel>Dan1</GLevel>
+		<Element>Mu</Element>
+		<EffectDesc>[size=10][color=#D06508]提高结丹级别的御器属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_b4</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_b6">
+		<DisplayName>少阳</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>9</Difficulty>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]提高结丹级别的法宝回灵属性降低炼气级别的术法冷却、术法灵气消耗与吟唱时间属性。。[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_b6</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_b8">
+		<DisplayName>地火录</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>9</Difficulty>
+		<GLevel>Dan1</GLevel>
+		<Element>Huo</Element>
+		<EffectDesc>[size=10][color=#D06508]提高结丹级别的术法属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_b8</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_c4">
+		<DisplayName>碧柳诀</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>18</Difficulty>
+		<GLevel>Dan2</GLevel>
+		<Element>Mu</Element>
+		<EffectDesc>[size=10][color=#D06508]提高金丹级别的御器属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_c4</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_c6">
+		<DisplayName>老阳</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>18</Difficulty>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]提高金丹级别的法宝回灵属性降低炼气级别的术法冷却、术法灵气消耗与吟唱时间属性。。[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_c6</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_c8">
+		<DisplayName>天火录</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>18</Difficulty>
+		<GLevel>Dan2</GLevel>
+		<Element>Huo</Element>
+		<EffectDesc>[size=10][color=#D06508]提高金丹级别的术法属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_c8</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_d4">
+		<DisplayName>苍松诀</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>27</Difficulty>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<EffectDesc>[size=10][color=#D06508]提高元神级别的御器属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_d4</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_d6">
+		<DisplayName>纯阳</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>27</Difficulty>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]提高元神级别的法宝回灵属性降低炼气级别的术法冷却、术法灵气消耗与吟唱时间属性。。[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_d6</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_d8">
+		<DisplayName>神火录</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>27</Difficulty>
+		<GLevel>God</GLevel>
+		<Element>Huo</Element>
+		<EffectDesc>[size=10][color=#D06508]提高元神级别的术法属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_d8</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_e4">
+		<DisplayName>染墨诀</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>36</Difficulty>
+		<GLevel>God2</GLevel>
+		<Element>Mu</Element>
+		<EffectDesc>[size=10][color=#D06508]提高真仙级别的御器属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_e4</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_e6">
+		<DisplayName>至阳</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>36</Difficulty>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]提高真仙级别的法宝回灵属性降低炼气级别的术法冷却、术法灵气消耗与吟唱时间属性。。[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_e6</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_Yang_e8">
+		<DisplayName>焚世录</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>36</Difficulty>
+		<GLevel>God2</GLevel>
+		<Element>Huo</Element>
+		<EffectDesc>[size=10][color=#D06508]提高真仙级别的术法属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_Yang_e8</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Item_MiBao_Nihilism1_YangYuqi">
+		<DisplayName>至阳斩阴</DisplayName>
+		<StarLevel>2</StarLevel>
+		<Difficulty>81</Difficulty>
+		<Desc>习得至阳斩阴剑的制作方法。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得 秘宝：\n至阳斩阴剑[/color][/size]</EffectDesc>
+		<Fabaos>
+			<li>Item_MiBao_Nihilism1_YangYuqi</li>
+		</Fabaos>
+	</Esoterica>
+
+	<Esoterica Name="Item_MiBao_Nihilism1_YangShufa">
+		<DisplayName>至阳纯罡</DisplayName>
+		<StarLevel>2</StarLevel>
+		<Difficulty>81</Difficulty>
+		<Desc>习得至阳纯罡罩的制作方法。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得 秘宝：\n至阳纯罡罩[/color][/size]</EffectDesc>
+		<Fabaos>
+			<li>Item_MiBao_Nihilism1_YangShufa</li>
+		</Fabaos>
+	</Esoterica>
+
+
+</List></Esotericas>

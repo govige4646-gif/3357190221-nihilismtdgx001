@@ -1,0 +1,192 @@
+﻿<ModifierDefs><List>
+	<Modifier Name="Gong_NihilismNone1_Yin_a4" Type="Normal">
+		<DisplayName>万灵魔傀录-御阴</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,1,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="1"/><!--法宝威力加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_a6" Type="Normal">
+		<DisplayName>万灵魔傀录-炼阴</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellLingCostAddP" AddV="-0.1"/><!--术法灵气消耗加成-->
+			<li Name="NpcFight_SpellCastTimeAddP" AddV="-0.1"/><!--术法吟唱时间加成-->
+			<li Name="NpcFight_SpellCoolDownAddP" AddV="-0.1"/><!--术法冷却时间加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_a8" Type="Normal">
+		<DisplayName>万灵魔傀录-阴法</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,1,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddV="1"/><!--术法伤害加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_b4" Type="Normal">
+		<DisplayName>万灵魔傀录-御阴</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,1,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="5"/><!--法宝威力加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_b6" Type="Normal">
+		<DisplayName>万灵魔傀录-炼阴</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellLingCostAddP" AddV="-0.5"/><!--术法灵气消耗加成-->
+			<li Name="NpcFight_SpellCastTimeAddP" AddV="-0.5"/><!--术法吟唱时间加成-->
+			<li Name="NpcFight_SpellCoolDownAddP" AddV="-0.5"/><!--术法冷却时间加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_b8" Type="Normal">
+		<DisplayName>万灵魔傀录-阴法</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,1,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddV="5"/><!--术法伤害加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_c4" Type="Normal">
+		<DisplayName>万灵魔傀录-御阴</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,1,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="10"/><!--法宝威力加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_c6" Type="Normal">
+		<DisplayName>万灵魔傀录-炼阴</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellLingCostAddP" AddV="-1"/><!--术法灵气消耗加成-->
+			<li Name="NpcFight_SpellCastTimeAddP" AddV="-1"/><!--术法吟唱时间加成-->
+			<li Name="NpcFight_SpellCoolDownAddP" AddV="-1"/><!--术法冷却时间加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_c8" Type="Normal">
+		<DisplayName>万灵魔傀录-阴法</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,1,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddV="10"/><!--术法伤害加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_d4" Type="Normal">
+		<DisplayName>万灵魔傀录-御阴</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,1,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="50"/><!--法宝威力加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_d6" Type="Normal">
+		<DisplayName>万灵魔傀录-炼阴</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellLingCostAddP" AddV="-5"/><!--术法灵气消耗加成-->
+			<li Name="NpcFight_SpellCastTimeAddP" AddV="-5"/><!--术法吟唱时间加成-->
+			<li Name="NpcFight_SpellCoolDownAddP" AddV="-5"/><!--术法冷却时间加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_d8" Type="Normal">
+		<DisplayName>万灵魔傀录-阴法</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,1,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddV="50"/><!--术法伤害加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_e4" Type="Normal">
+		<DisplayName>万灵魔傀录-御阴</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,1,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="100"/><!--法宝威力加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_e6" Type="Normal">
+		<DisplayName>万灵魔傀录-炼阴</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellLingCostAddP" AddV="-10"/><!--术法灵气消耗加成-->
+			<li Name="NpcFight_SpellCastTimeAddP" AddV="-10"/><!--术法吟唱时间加成-->
+			<li Name="NpcFight_SpellCoolDownAddP" AddV="-10"/><!--术法冷却时间加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yin_e8" Type="Normal">
+		<DisplayName>万灵魔傀录-阴法</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,1,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddV="100"/><!--术法伤害加成-->
+		</Properties>
+	</Modifier>
+
+</List></ModifierDefs>

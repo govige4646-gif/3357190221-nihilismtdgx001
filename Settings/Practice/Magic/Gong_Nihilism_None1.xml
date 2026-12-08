@@ -1,0 +1,72 @@
+<Magics><List>
+	<Magic Name="Gong_Nihilism_None1_Magic_ZKF" Type="Class">
+		<DisplayName>制傀法</DisplayName>
+		<Desc>万灵魔傀录中传承的绝学，可凭借一副工具傀儡，复活一名濒死生物并转换为己方阵营，当其在存活状态时若灵气值到100点以下时，其体内傀儡则会成功吞噬其肉身与魂魄，化为魔傀。</Desc>
+		<Icon>res\Sprs\ui\icon_dinglu01</Icon>
+		<Kind>Bad</Kind>
+		<Param1>5</Param1>
+		<Penalty>1</Penalty>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<Ani>chuangong1</Ani>
+		<ClassName>Gong_Nihilism_None1_Magic_ZKF</ClassName>
+		<MaxArea>64</MaxArea>
+		<ShowInPAttacker>1</ShowInPAttacker>
+		<TargetDesc>请选择一名弥留生物</TargetDesc>
+		<ItemCost>
+			<li name="Item_Other_PuppetTest" count="1"/>
+		</ItemCost>
+	</Magic>
+
+
+	<Magic Name="Gong_Nihilism_None1_Magic_QKDF" Type="Class">
+		<DisplayName>千傀大法</DisplayName>
+		<Desc>万灵魔傀录中传承的绝学，可凭借一副魔傀为躯，借助幽、宁、灵三珀化为三魂，元灵之珀碎为七魄，成就魔傀，其实力为本体的七成，且灵气上限受施法者的灵力加成……</Desc>
+		<Icon>res\Sprs\ui\icon_kuilei01</Icon>
+		<Kind>None</Kind>
+		<Param1>5</Param1>
+		<Penalty>1</Penalty>
+		<SelectMode>None</SelectMode>
+		<Ani>chuangong1</Ani>
+		<ClassName>Gong_Nihilism_None1_Magic_QKDF</ClassName>
+		<ItemCost>
+			<li name="Gong_Nihilism_None1_Puppet" count="1"/>
+			<li name="Item_SoulCrystalYou" count="1"/>
+			<li name="Item_SoulCrystalNing" count="1"/>
+			<li name="Item_SoulCrystalLing" count="1"/>
+			<li name="Item_SoulCrystalYuanLing" count="1"/>
+		</ItemCost>
+	</Magic>
+
+	<Magic Name="Gong_Nihilism_None1_Magic_DLJ" Type="Class">
+		<DisplayName>盗灵诀</DisplayName>
+		<Desc>万灵魔傀录中传承的绝学，可盗取濒死者与死者的灵气上限为己所用。</Desc>
+		<Icon>res\Sprs\ui\icon_dinglu01</Icon>
+		<Kind>None</Kind>
+		<Param1>5</Param1>
+		<Penalty>1</Penalty>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<Ani>chuangong1</Ani>
+		<ClassName>Gong_Nihilism_None1_Magic_DLJ</ClassName>
+		<MaxArea>64</MaxArea>
+		<ShowInPAttacker>1</ShowInPAttacker>
+		<TargetDesc>请选择一名濒死者或死者</TargetDesc>
+	</Magic>
+
+	<Magic Name="Gong_Nihilism_None1_Magic_ZTB" Type="Class">
+		<DisplayName>化傀诀</DisplayName>
+		<Desc>万灵魔傀录中传承的绝学，借魔傀化为傀壳，可以真仙之身存于世间。</Desc>
+		<Icon>res/Sprs/ui/icon_tihu01</Icon>
+		<Kind>None</Kind>
+		<Param1>5</Param1>
+		<Penalty>0</Penalty>
+		<SelectMode>None</SelectMode>
+		<Ani>chuangong1</Ani>
+		<ClassName>Gong_Nihilism_None1_Magic_ZTB</ClassName>
+		<ItemCost>
+			<li name="Gong_Nihilism_None1_Puppet" count="1"/>
+		</ItemCost>
+	</Magic>
+
+</List></Magics>

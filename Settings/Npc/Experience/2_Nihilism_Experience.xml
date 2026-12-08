@@ -1,0 +1,13 @@
+﻿<Experiences><List>
+	<Experience Name="100000101">
+	    <DisplayName>机关术士</DisplayName>
+	    <Desc>异界穿越过来的机关术士……</Desc>
+	    <Point>-5</Point>
+	    <Hide>1</Hide>
+		<Items>
+			<li Name= "Item_Nihilism_Gone1" Count="1"/>
+		</Items>
+		<NpcSlot>0</NpcSlot>
+  	</Experience>
+
+</List></Experiences>

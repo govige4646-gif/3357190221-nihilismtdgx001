@@ -1,0 +1,22 @@
+<MoodDefs><List>
+	<Mood Name="Gong_Nihilism_None1_Magic_ZKF">
+		<DisplayName>魔性</DisplayName>
+		<Desc>骨子里透露出来的喜悦，真的是喜悦么……呵呵呵……哈哈哈哈！！！</Desc>
+		<StoryDesc>骨子里透露出来的喜悦……真的是喜悦么……呵呵呵……哈哈哈哈！！！</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<StackRatio>0.6</StackRatio>
+		<Value>10000</Value>
+		<Duration>0</Duration>
+	</Mood>
+
+	<Mood Name="Gong_Nihilism_None1_Magic_QKDF">
+		<DisplayName>魔傀</DisplayName>
+		<Desc>将一切，献给我们的造物主！！！</Desc>
+		<StoryDesc>将一切，献给我们的造物主！！！</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<StackRatio>0.6</StackRatio>
+		<Value>10000</Value>
+		<Duration>0</Duration>
+	</Mood>
+
+</List></MoodDefs>

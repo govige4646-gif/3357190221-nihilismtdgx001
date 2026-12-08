@@ -1,0 +1,182 @@
+﻿<ModifierDefs><List>
+	<Modifier Name="Gong_NihilismNone1_Yang_a4" Type="Normal">
+		<DisplayName>万灵魔傀录-御阳</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,1,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="1"/><!--法宝威力加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_a6" Type="Normal">
+		<DisplayName>万灵魔傀录-炼阳</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoLingRecoverK" AddV="1"/><!--法宝回灵倍率-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_a8" Type="Normal">
+		<DisplayName>万灵魔傀录-阳法</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,1,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddV="1"/><!--术法伤害加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_b4" Type="Normal">
+		<DisplayName>万灵魔傀录-御阳</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,1,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="5"/><!--法宝威力加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_b6" Type="Normal">
+		<DisplayName>万灵魔傀录-炼阳</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoLingRecoverK" AddV="5"/><!--法宝回灵倍率-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_b8" Type="Normal">
+		<DisplayName>万灵魔傀录-阳法</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,1,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddV="5"/><!--术法伤害加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_c4" Type="Normal">
+		<DisplayName>万灵魔傀录-御阳</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,1,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="10"/><!--法宝威力加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_c6" Type="Normal">
+		<DisplayName>万灵魔傀录-炼阳</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoLingRecoverK" AddV="10"/><!--法宝回灵倍率-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_c8" Type="Normal">
+		<DisplayName>万灵魔傀录-阳法</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,1,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddV="10"/><!--术法伤害加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_d4" Type="Normal">
+		<DisplayName>万灵魔傀录-御阳</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,1,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="50"/><!--法宝威力加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_d6" Type="Normal">
+		<DisplayName>万灵魔傀录-炼阳</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoLingRecoverK" AddV="50"/><!--法宝回灵倍率-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_d8" Type="Normal">
+		<DisplayName>万灵魔傀录-阳法</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,1,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddV="50"/><!--术法伤害加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_e4" Type="Normal">
+		<DisplayName>万灵魔傀录-御阳</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,1,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddV="100"/><!--法宝威力加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_e6" Type="Normal">
+		<DisplayName>万灵魔傀录-炼阳</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoLingRecoverK" AddV="100"/><!--法宝回灵倍率-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_NihilismNone1_Yang_e8" Type="Normal">
+		<DisplayName>万灵魔傀录-阳法</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,1,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddV="100"/><!--术法伤害加成-->
+		</Properties>
+	</Modifier>
+
+</List></ModifierDefs>

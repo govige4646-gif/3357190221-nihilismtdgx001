@@ -1,0 +1,48 @@
+﻿<Stories><List>	
+
+	<Story Name="Gong_Nihilism_None1"  Parent="BaseFillingStory">
+		<DisplayName>魔傀现世</DisplayName>
+		<Desc>[NAME]来到这处地点，意图探寻魔傀现世的秘密。</Desc>
+		<Selections>
+			<li>
+				<Display>探索</Display>
+				<OKResult><![CDATA[
+				if ( me:GetLuck()) >= 8 then
+					me:AddMsg("[NAME]探寻了许久，最终在一具具尸体中发现了这卷密卷。");
+					me:DropAwardItem("Item_Nihilism_Gone1", 1);
+					story:FinishSecret();
+				else 
+					me:AddMsg("[NAME]探寻了许久，最终还是没有发现，遗憾离开。");
+				end
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>离开</Display> 
+				<OKResult>me:AddMsg(XT("[NAME]不愿意多花功夫，离开了此地。"));</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Gong_Nihilism_None1_Magic_ZTB"  Parent="BaseFillingStory">
+		<DisplayName>化傀诀</DisplayName>
+		<Desc>于体外形成傀壳，遮蔽天机以得逍遥，或以真仙之姿展露于天道之前。</Desc>
+		<Selections>
+			<li>
+				<Display>运行大法</Display>
+				<OKResult>
+					<![CDATA[
+					if me:CheckFeature("Gong_Nihilism_None1_Magic_ZTB") == true  then
+						me.npcObj.PropertyMgr:RemoveFeature("Gong_Nihilism_None1_Magic_ZTB");
+						me:AddMsg("[NAME]逆运化傀诀，回归了天道的监管。");
+					else 
+						me.npcObj.PropertyMgr:AddFeature("Gong_Nihilism_None1_Magic_ZTB");
+						me:AddMsg("[NAME]正运化傀诀，屏蔽了天道的监管。");
+					end
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+</List></Stories>

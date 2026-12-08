@@ -1,0 +1,108 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_Nihilism_None1_MK"><!--功法ID-->
+		<DisplayName>魔傀录</DisplayName><!--功法显示名字-->
+		<Desc>原版的魔傀录，剔除了“杂质”，显得更加纯粹而强大。</Desc>
+		<YinYang>1</YinYang>
+		<SelectDesc>此功法神乎其技，得阴阳之妙道，纯粹而强大，是否进行修炼？</SelectDesc>
+		<FiveBaseNeed>0,0,0,0,0</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>None</ElementKind>
+		<Hide>3</Hide>
+		<Skill> <!--飞升后可用技能--><!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>jiangdao</li>
+			<li>guanding</li>
+			<li>ciqi</li>
+			<li>kaiguang</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		<Stages>
+			<Stage Name="Stage1" Level="3"><!--炼气期为Level=“1-3"-->
+				<DisplayName>操傀</DisplayName>
+				<Desc>操纵机关傀儡，以得其中玄妙。</Desc>
+				<Value>100000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>天怒</DisplayName>
+						<Desc>[color=#D06508]天道所感，降劫于身。[/color]</Desc>
+						<ThunderValue>1000000</ThunderValue>
+						<NeckCountdown>300</NeckCountdown>
+						<AddModifier>Gong_Nihilism_None1_Qi2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="6"><!--结丹期为Level=“3-6"-->
+				<DisplayName>掌灵</DisplayName>
+				<Desc>融入生灵之魂，化灵傀为己用。</Desc>
+				<Value>300000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>天怒</DisplayName>
+						<Desc>[color=#D06508]天道所感，降劫于身。[/color]</Desc>
+						<ThunderValue>2000000</ThunderValue>
+						<NeckCountdown>300</NeckCountdown>
+						<AddModifier>Gong_Nihilism_None1_Dan1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage3" Level="9"><!--金丹期为Level=“7-9"-->
+				<DisplayName>得天</DisplayName>
+				<Desc>感悟天地之造化，得其纵灵之法。</Desc>
+				<Value>30000000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>天怒</DisplayName>
+						<Desc>[color=#D06508]天道所感，降劫于身。[/color]</Desc>
+						<ThunderValue>3000000</ThunderValue>
+						<NeckCountdown>300</NeckCountdown>
+						<AddModifier>Gong_Nihilism_None1_Dan2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage4" Level="12"><!--元神期为Level=“10-12"-->
+				<DisplayName>化道</DisplayName>
+				<Desc>悟傀儡之觉奥，化成仙之大道。</Desc>
+				<Value>300000000</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Thunder">
+						<DisplayName>天怒</DisplayName>
+						<Desc>[color=#D06508]天道所感，降劫于身。[/color]</Desc>
+						<ThunderValue>4000000</ThunderValue>
+						<NeckCountdown>240</NeckCountdown>
+						<AddModifier>Gong_Nihilism_None1_God1</AddModifier>
+					</Neck>
+					<Neck Location="0.4" Kind="Thunder">
+						<DisplayName>天怒</DisplayName>
+						<Desc>[color=#D06508]天道所感，降劫于身。[/color]</Desc>
+						<ThunderValue>50000000</ThunderValue>
+						<NeckCountdown>180</NeckCountdown>
+						<AddModifier>Gong_Nihilism_None1_God2</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Thunder">
+						<DisplayName>天怒</DisplayName>
+						<Desc>[color=#D06508]天道所感，降劫于身。[/color]</Desc>
+						<ThunderValue>600000000</ThunderValue>
+						<NeckCountdown>120</NeckCountdown>
+						<AddModifier>Gong_Nihilism_None1_God3</AddModifier>
+					</Neck>
+					<Neck Location="0.8" Kind="Thunder">
+						<DisplayName>天怒</DisplayName>
+						<Desc>[color=#D06508]天道所感，降劫于身。[/color]</Desc>
+						<ThunderValue>700000000</ThunderValue>
+						<NeckCountdown>60</NeckCountdown>
+						<AddModifier>Gong_Nihilism_None1_God4</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Die">
+						<DisplayName>天道枷锁</DisplayName>
+						<Desc>[color=#D06508]天道不允魔傀成仙，以防之祸乱仙界！[/color]</Desc>
+					</Neck>
+				</Necks>
+			</Stage>
+
+		</Stages>
+	</Gong>
+</List></Gongs>

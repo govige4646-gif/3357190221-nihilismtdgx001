@@ -1,0 +1,179 @@
+﻿<Esotericas><List>
+	
+	<Esoterica Name="Gong_NihilismNone1_MakePuppet">
+		<DisplayName>御灵术</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_yushi01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]习得神通：御灵术\n对躯体释放，将其唤醒。被唤醒的躯体可以承担一些简单的苦力劳动，其素质与躯体生前境界有关。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>MakePuppet</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_NihilismNone1_BuidPuppet">
+		<DisplayName>赋灵术</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_kuilei01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]习得神通：赋灵术\n对傀儡释放，赋予其灵性。赋灵的傀儡可以承担一些简单的苦力劳动，其素质与傀儡制作的品阶有关。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>BuidPuppet</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="Gong_Nihilism_None1_Magic_ZKF">
+		<DisplayName>制傀法</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_dinglu01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]习得神通：制傀法\n对濒死生物释放，可使其复活并转换为己方阵营，当其存活时灵气少于100点时，则制作魔傀成功。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>Gong_Nihilism_None1_Magic_ZKF</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="Gong_Nihilism_None1_Magic_QKDF">
+		<DisplayName>千傀大法</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_kuilei01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]习得神通：千傀大法\n需要一副魔傀，幽、宁、灵、元灵之珀各一枚，制作实力为本体七成的魔傀。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>Gong_Nihilism_None1_Magic_QKDF</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="Gong_Nihilism_None1_Magic_DLJ">
+		<DisplayName>盗灵诀</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_dinglu01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]习得神通：盗灵诀\n对濒死者或躯体释放，可盗取其一成灵气上限，并提升自身0.1年寿命，增加法宝威力、术法威力、护盾强度各10%。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>Gong_Nihilism_None1_Magic_DLJ</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="Gong_Nihilism_None1_Magic_ZTB">
+		<DisplayName>化傀诀</DisplayName>
+		<Icon>res\Sprs\ui\icon_tihu01</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>遮天庇道，隐天地之威。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得神通：\n化傀诀[/color][/size]</EffectDesc>
+		<Magics>
+			<li>Gong_Nihilism_None1_Magic_ZTB</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_YinYang_a6">
+		<DisplayName>太极·炼气</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>3</Difficulty>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]提高炼气级别的护盾属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_YinYang_a6</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_YinYang_b6">
+		<DisplayName>太极·结丹</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>9</Difficulty>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]提高结丹级别的护盾属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_YinYang_b6</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_YinYang_c6">
+		<DisplayName>太极·金丹</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>18</Difficulty>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]提高金丹级别的护盾属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_YinYang_c6</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_YinYang_d6">
+		<DisplayName>太极·元神</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>27</Difficulty>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]提高元神级别的护盾属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_YinYang_d6</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Gong_NihilismNone1_YinYang_e6">
+		<DisplayName>太极·真仙</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>36</Difficulty>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]提高真仙级别的护盾属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_NihilismNone1_YinYang_e6</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Item_MiBao_Nihilism1_YinYangYuqi">
+		<DisplayName>太极两仪</DisplayName>
+		<StarLevel>2</StarLevel>
+		<Difficulty>81</Difficulty>
+		<Desc>习得太极两仪剑的制作方法。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得 秘宝：\n太极两仪剑[/color][/size]</EffectDesc>
+		<Fabaos>
+			<li>Item_MiBao_Nihilism1_YinYangYuqi</li>
+		</Fabaos>
+	</Esoterica>
+
+	<Esoterica Name="Item_MiBao_Nihilism1_YinYangShufa">
+		<DisplayName>后土纯罡</DisplayName>
+		<StarLevel>2</StarLevel>
+		<Difficulty>81</Difficulty>
+		<Desc>习得后土纯罡罩的制作方法。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得 秘宝：\n后土纯罡罩[/color][/size]</EffectDesc>
+		<Fabaos>
+			<li>Item_MiBao_Nihilism1_YinYangShufa</li>
+		</Fabaos>
+	</Esoterica>
+
+</List></Esotericas>
